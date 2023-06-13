@@ -4,7 +4,7 @@ Module panda3dCV
 Classes
 -------
 
-`XR_arucoTracker(camera: panda3d.core.NodePath, baseInput: direct.showbase.ShowBase.ShowBase, intristics, distcoefficent)`
+XR_arucoTracker(camera: panda3d.core.NodePath, baseInput: direct.showbase.ShowBase.ShowBase, intristics, distcoefficent)
 :   Manages list of tracked ids with their respective models
     
     Args:
