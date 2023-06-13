@@ -9,9 +9,9 @@ Classes
     
 Args:
 
-intristics (_type_): _description_
+intristics (ndarray): intristics of the tracking camera got from calibration data 
         
-distcoefficent (_type_): _description_
+distcoefficent (ndarray): disort coefficent of the tracking camera got from calibration data 
 
 Methods
 -------
@@ -28,7 +28,7 @@ radial Z (float): z depth value calculated from the center of the camera
 
 
 #### registerNodePathToID(self, nodes)
-    :   _summary_
+    :   registers game objects to the trackers ID for visualising the 3d object
 
 Args:
             nodes (_type_): nodes to move using aruco poses
